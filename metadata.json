@@ -1,0 +1,6 @@
+{
+  "name": "Aether Store",
+  "description": "PlayStation 5-inspired app webstore with developer dashboard, picture and video uploads, user reviews, signed download links, and WebUSB installation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
